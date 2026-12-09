@@ -3,7 +3,7 @@ src-git luci https://git.openwrt.org/project/luci.git^4bfd1102236f7f737da4257ca7
 src-git routing https://git.openwrt.org/feed/routing.git^4b9891b9136259f93294a424507ed24c5e8c1cbd
 src-git telephony https://git.openwrt.org/feed/telephony.git^67281dfcb4f2beee48af0cbf689a71d96f3ce339
 src-git video https://github.com/openwrt/video.git^e7c09fa7d264039622f8cfab25e6a1eee651c3ea
-src-git nss https://github.com/kuncy7/nss-packages.git^be1d4f543435957e1214183b66c598b2779872d5
+src-git nss https://github.com/kuncy7/nss-packages.git^d52b55b982b8e1b61e7764aeb77faaf594ae4857
 #src-git targets https://github.com/openwrt/targets.git
 #src-git oldpackages http://git.openwrt.org/packages.git
 #src-link custom /usr/src/openwrt/custom-feed
